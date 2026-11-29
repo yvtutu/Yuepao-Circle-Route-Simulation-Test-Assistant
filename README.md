@@ -9,4 +9,5 @@
 
            悦跑圈虚拟路线助手
 1：下载github仓库里JoyrunRouteTest.exe这个程序
-2：启动后进行<img width="719" height="589" alt="image" src="https://github.com/user-attachments/assets/12d1db56-3ec5-4a20-b312-70285ccc3797" />
+2：启动后应该看到这么一张图
+<img width="719" height="589" alt="image" src="https://github.com/user-attachments/assets/12d1db56-3ec5-4a20-b312-70285ccc3797" />
